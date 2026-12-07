@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-offline/
+*.log
+*.log.err
+*.pid
+public-url.txt
+.env
+.DS_Store
